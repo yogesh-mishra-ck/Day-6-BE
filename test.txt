@@ -1,3 +1,7 @@
 Hello this is the day-6 file for testing git basics and using ssh
 Changes done by f1 branch
-F3 branch
+
+squashing commits here
+1st
+2nd
+3rd
